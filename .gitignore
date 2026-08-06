@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Datasets
+dataset/
+UCF101/
+
+# Model files
+*.pth
+*.pt
+*.h5
+*.pkl
+
+# Videos
+*.mp4
+*.avi
+
+# Archives
+*.zip
+*.rar
+
+# Logs
+logs/
